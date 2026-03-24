@@ -1,0 +1,32 @@
+{
+  "platforms": {
+    "instagram": {
+      "enabled": true,
+      "post_as_draft": true,
+      "max_chars": 2200,
+      "hashtags_max": 30,
+      "formats": ["image", "carousel", "reel"]
+    },
+    "tiktok": {
+      "enabled": true,
+      "post_as_draft": true,
+      "max_chars": 2200,
+      "formats": ["video"]
+    },
+    "linkedin": {
+      "enabled": true,
+      "post_as_draft": true,
+      "max_chars": 3000,
+      "hashtags_max": 5,
+      "formats": ["text", "image", "article"]
+    },
+    "x": {
+      "enabled": true,
+      "post_as_draft": true,
+      "max_chars": 280,
+      "formats": ["tweet", "thread"]
+    }
+  },
+  "default_mode": "draft",
+  "auto_publish": false
+}

@@ -1,0 +1,11 @@
+# Clés API — ne JAMAIS envoyer sur GitHub
+.env
+
+# Logs locaux
+logs/*.log
+logs/*.json
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+*.tmp
